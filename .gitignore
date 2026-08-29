@@ -1,0 +1,38 @@
+﻿# Executables and Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Heavy AI Models & Weights
+*.onnx
+*.bin
+*.param
+*.pth
+*.pt
+*.safetensors
+models/
+
+# PyInstaller & Build outputs
+build/
+dist/
+releases/
+*.pyz
+*.pkg
+*.toc
+
+# Python cache & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Logs & temp processing data
+*.log
+u2net_processing_log.json
+processing_log.json
+*.tmp*
+.DS_Store
+Thumbs.db

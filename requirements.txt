@@ -1,0 +1,8 @@
+﻿rembg>=2.0.50
+Pillow>=10.0.0
+onnxruntime-directml>=1.15.0
+pymatting>=1.1.8
+scikit-image>=0.20.0
+scipy>=1.10.0
+tqdm>=4.65.0
+pyinstaller>=6.0.0
